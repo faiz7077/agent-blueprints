@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-blueprints"
+version = "0.1.0"
+description = "Runnable multi-model agent blueprints for OpenAI-compatible inference providers."
+requires-python = ">=3.10"
+dependencies = ["openai>=1.40", "httpx2"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["blueprints", "blueprints.support_router", "gtm"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

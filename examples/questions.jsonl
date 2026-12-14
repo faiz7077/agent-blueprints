@@ -1,0 +1,10 @@
+{"question": "What is the default value of --llm for taskforge run?", "expect": ["fake"]}
+{"question": "How do I install TaskForge for development?", "expect": ["pip install -e"]}
+{"question": "Which command loads runs into DuckDB?", "expect": ["warehouse"]}
+{"question": "What does --max-harden control and what is its default?", "expect": ["2"]}
+{"question": "Where does the agreement command write its disagreements?", "expect": ["agreement.md"]}
+{"question": "My run shipped very few tasks and most were dropped as too easy. What can I change, and what do the harden and clarify stages do about it?", "expect": ["--max-harden"]}
+{"question": "Should I use the Docker sandbox or the subprocess sandbox for untrusted code, and why?", "expect": ["docker", "not a security boundary"]}
+{"question": "I want to calibrate against Claude instead of Groq. What do I need to install and set, and what command do I run?", "expect": ["[claude]", "ANTHROPIC_API_KEY", "--target-provider claude"]}
+{"question": "How much does TaskForge cost per month?", "expect": []}
+{"question": "Does TaskForge support Kubernetes job scheduling?", "expect": []}
